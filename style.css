@@ -197,3 +197,19 @@ nav{
 /* Slide dot Style End */
 
 /* Hero Section End */
+
+/* Clients Section Start */
+
+#ourClients .container {
+  max-width: 1152px;
+}
+.clientsContents h1 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+.clientsContents p {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Clients Section End */
