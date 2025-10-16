@@ -85,8 +85,17 @@ select {
 .jsutify_content_space_between {
   justify-content: space-between;
 }
+.btn {
+  padding: 14px 32px;
+  border-radius: 4px;
+  color: var(--white-color);
+  background-color: var(--brand-color);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
 
-/* Head you start */
+/* Header you start */
 nav{
     width: 100%;
     padding: 30px 0px;
@@ -132,6 +141,10 @@ nav{
     line-height: 20px;
 }
 
+/* Header you End */
+
+
+/* Hero section Start  */
 #hero_Section{
       background-color: var(--bg-color);
       margin-bottom: 40px;
@@ -213,3 +226,83 @@ nav{
 }
 
 /* Clients Section End */
+
+
+/* Community section satrt */
+#community{
+  min-height: 416px;
+  margin-bottom: 42px;
+}
+#community .container{
+  max-width: 1152px;
+}
+
+.communityContent h1{
+  text-align: center;
+  margin-bottom: 8px;
+}
+.communityContent p{
+  text-align: center;
+  margin-bottom: 16px;
+}
+.communityMembership{
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.MembershipContent{
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 2px 4px rgba(171, 190, 209, 0.2);
+  border-radius: 8px;
+  height: 260px;
+  width: 299px;
+}
+.MembershipContentTwo{
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 2px 4px rgba(171, 190, 209, 0.2);
+  border-radius: 8px;
+  height: 280px;
+  width: 299px;
+}
+.MembershipContentTwo h1{
+  width: 267px;
+  height: 72px;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.MembershipContentTwo p{
+  text-align: center;
+  width: 251px;
+  font-size: 14px;
+  width: 240px;
+  height: 80px;
+}
+.membershipLogo{
+  margin-bottom: 16px;
+}
+.MembershipContent h1{
+  width: 267px;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.MembershipContent p{
+  text-align: center;
+  width: 251px;
+  font-size: 14px;
+}
+/* Community section End */
