@@ -118,12 +118,12 @@ nav{
     font-size: 14px;
     font-weight: 500;
     line-height: 20px;
-    padding: 0px 20px;
+    padding: 10px 20px;
     border-radius: 6px;
 }
 
 .signUpButton{
-    padding: 0px 20px;
+    padding: 10px 20px;
     border-radius: 6px;
     color: var(--white-color);
     background-color: var(--brand-color);
@@ -131,3 +131,69 @@ nav{
     font-weight: 500;
     line-height: 20px;
 }
+
+#hero_Section{
+      background-color: var(--bg-color);
+      margin-bottom: 40px;
+      position: relative;
+
+
+}
+
+#hero_Section .container{
+    max-width: 1152px;
+    min-height: 599px;
+    gap: 104px;
+    justify-content: space-between;
+}
+
+.heroSecContent{
+    max-width: 657px;
+    padding-top: 161px;
+    flex-direction: column;
+    justify-content: center;
+}
+.heroSecContent h1{
+    color: var(--title-color);
+    font-weight: 600px;
+    font-size: 64px;
+    line-height: 74px;
+
+}
+.heroSecContent h1 span{
+    color: var(--brand-color);
+}
+
+.heroSecContent p{
+    margin-bottom: 32px;
+}
+
+.heroSectionLogo{
+    padding-top: 96px;
+}
+/* Slide dot Style Start */
+.load{
+    position: absolute;
+    left: 50%;
+    top: 573px;
+    transform: translate(-50%, 50%);
+    gap: 8px;
+
+}
+
+.load div{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--brand-color);
+}
+.load div:nth-child(2){
+    background-color: #c2e1c7;
+}
+.load div:nth-child(3){
+    background-color: #c2e1c7;
+}
+
+/* Slide dot Style End */
+
+/* Hero Section End */
