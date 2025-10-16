@@ -71,6 +71,63 @@ button,
 textarea,
 select {
   font: inherit;
-  /* margin */
+ 
 }
 /* css reset code End */
+.flex {
+  display: flex;
+}
+
+ .align_items_center {
+  align-items: center;
+} 
+
+.jsutify_content_space_between {
+  justify-content: space-between;
+}
+
+/* Head you start */
+nav{
+    width: 100%;
+    padding: 30px 0px;
+    background-color: var(--bg-color);
+}
+.container{
+    max-width: 1230px;
+    margin: auto;
+}
+
+.navMenu ul{
+    gap:48px;
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+.navMenu a{
+    color: var(--text-color);
+}
+
+.navButton{
+    justify-content: center;
+    gap: 14px;
+}
+
+.loginButton {
+    color: var(--brand-color);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    padding: 0px 20px;
+    border-radius: 6px;
+}
+
+.signUpButton{
+    padding: 0px 20px;
+    border-radius: 6px;
+    color: var(--white-color);
+    background-color: var(--brand-color);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+}
