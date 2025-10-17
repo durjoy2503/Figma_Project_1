@@ -393,3 +393,14 @@ nav{
   color: var(--p-color);
 }
 /*Achievments Section End */
+
+
+/* Calender Section Start */
+#calender{
+  margin-bottom: 48px;
+}
+#calender .container {
+  max-width: 1152px;
+}
+/* Calender Section End */
+
